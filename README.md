@@ -14,7 +14,6 @@ This repository contains the working code for the first two parts, plus a crash 
 > Educational prototype, not a certified safety device.
 
 **Author:** Bapanapalle Pranav
-Done as a group project; this is my individual upload of the work.
 
 ---
 
